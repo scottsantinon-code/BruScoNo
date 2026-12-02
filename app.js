@@ -1,6 +1,6 @@
 import {icon,areaIcon} from './icons.js';
 import {taskGroups,shortDate,routineProgress,validDay} from './ui-model.js?v=20261115-spare-time';
-import {setupMobile,renderMobile,showPayHistory} from './mobile-release.js?v=20261116-routine';
+import {setupMobile,renderMobile,showPayHistory} from './mobile-release.js?v=20261202-shift-brief';
 import {createSignInAttempt} from './sign-in.js';
 import {connectBackend} from './backend.js';
 import {recurringTasks} from './routines.js?v=20261115-laundry-instructions';
@@ -83,7 +83,7 @@ function render(){
  const earned=visible('timeEntries').reduce((n,e)=>n+e.hours*e.rate,0),expenses=visible('expenses').reduce((n,e)=>n+e.amount,0),paid=visible('payments').reduce((n,e)=>n+e.amount,0),balance=earned+expenses-paid;
  for(const id of ['balanceAmount','homeBalanceAmount'])$(id).textContent=member?.role==='agent'?'Restricted':invalid?'Review required':ready?money(balance):(pending?'Syncing…':'Checking current data…');
  $('totalEarned').textContent=invalid?'Review required':ready?money(earned):'…';$('totalExpenses').textContent=invalid?'Review required':ready?money(expenses):'…';$('totalPaid').textContent=invalid?'Review required':ready?money(paid):'…';
- renderMobile({user,member,state,workerId,loaded,financialBusy:financialBusy(),invalid,ready,validEntry,action,backend,switchTab});
+ renderMobile({user,member,state,workerId,loaded,financialBusy:financialBusy(),invalid,ready,validEntry,action,backend,switchTab,busy});
  restoreFocus(focus);
 }
 function iconButton(name,label,fn,cls='btn-icon'){const b=button('',fn,cls);b.append(icon(name));b.setAttribute('aria-label',label);b.title=label;return b;}

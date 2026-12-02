@@ -260,3 +260,44 @@ progress::-moz-progress-bar{background:var(--primary);border-radius:20px}
 .routine-shortcut>[data-icon]:last-child .ui-icon{width:18px;height:18px}
 .routine-shortcut:hover{background:#dfe8ff}
 .extra-count{margin-left:7px;font-size:12px;font-variant-numeric:tabular-nums;color:var(--primary)}
+
+/* Start-of-shift brief, 02/12/2026 */
+.shift-brief{display:flex;flex-direction:column;gap:14px;margin:0 0 18px}
+.shift-brief:empty{display:none}
+.brief-section{background:white;border:1px solid var(--border);border-radius:16px;padding:14px 14px 10px}
+.brief-title{font-size:15px;font-weight:700;margin:0 0 10px}
+.brief-notes{background:var(--attention-soft);border-color:#edd7ad}
+.brief-notes .brief-title{color:var(--attention)}
+.brief-note{display:grid;grid-template-columns:20px minmax(0,1fr);gap:4px 10px;align-items:start;padding:10px 0;border-top:1px solid #edd7ad}
+.brief-note:first-of-type{border-top:0;padding-top:2px}
+.brief-note>.ui-icon{width:18px;height:18px;margin-top:3px;color:var(--attention)}
+.brief-note-text{font-size:15px;white-space:pre-wrap}
+.brief-ack{grid-column:2;justify-self:start;margin-top:4px;background:white;border:1px solid #d9b977;color:var(--attention);font-weight:650;border-radius:10px;padding:6px 14px;min-height:36px}
+.brief-job{display:flex;align-items:center;gap:12px;min-height:48px;padding:6px 0;border-top:1px solid var(--border)}
+.brief-job:first-of-type{border-top:0}
+.brief-job .checkbox{flex:0 0 auto}
+.brief-job-text{font-size:15px;min-width:0}
+.brief-jobs .brief-title:only-child{margin:0 0 4px;color:var(--text-muted);font-weight:600}
+.brief-more{min-height:40px;padding:6px 0;color:var(--primary);font-weight:600}
+.shop-link{color:var(--text)}
+.home-pay{display:flex;flex-direction:column;gap:8px;margin:4px 0 18px}
+.home-pay:empty{display:none}
+.pay-strip{display:grid;grid-template-columns:22px minmax(0,1fr) 16px;gap:4px 12px;align-items:center;width:100%;padding:12px 14px;border-radius:14px;border:1px solid var(--border);background:white;text-align:left}
+.pay-strip>.ui-icon:first-child{width:20px;height:20px}
+.pay-strip>.ui-icon:nth-child(3){width:16px;height:16px;color:var(--text-muted)}
+.pay-strip-copy{display:flex;justify-content:space-between;align-items:baseline;gap:10px;min-width:0}
+.pay-strip-label{font-size:14px;color:var(--text-muted)}
+.pay-strip-amount{font-size:17px}
+.pay-strip-note{grid-column:2/-1;font-size:13px}
+.pay-strip.credit>.ui-icon:first-child,.pay-strip.credit .pay-strip-amount{color:var(--success)}
+.pay-strip.low{background:var(--attention-soft);border-color:#edd7ad;color:var(--attention)}
+.pay-strip.low .pay-strip-label{color:var(--attention)}
+.pay-strip.owed{background:var(--danger-soft);border-color:#edc7ca;color:var(--danger)}
+.pay-strip.owed .pay-strip-label{color:var(--danger)}
+.end-shift{margin:6px 0 10px;font-size:14px;color:var(--text-muted);font-weight:650;text-transform:uppercase;letter-spacing:.04em}
+.balance-explain{font-size:14px;line-height:1.4;opacity:.92;margin:6px 0 4px}
+.balance-card.credit{background:#155a40}
+.balance-card.low{background:#7a4a08}
+.balance-card.owed{background:#8f2330}
+.shop-link>.ui-icon:last-child,.spare-link>.ui-icon:last-child{margin-left:auto;width:16px;height:16px}
+.spare-link{margin-top:-6px}
